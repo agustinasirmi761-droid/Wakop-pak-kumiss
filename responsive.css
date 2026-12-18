@@ -1,0 +1,92 @@
+/* =========================================================
+   responsive.css - Aturan Responsif Tablet & Smartphone
+   Dipisahkan dari style.css
+   ========================================================= */
+
+/* Layar Tablet (maksimal 900px) */
+@media (max-width: 900px) {
+  main {
+    margin: 1.5rem auto;
+    padding: 0 1.25rem;
+  }
+
+  section {
+    padding: 1.75rem;
+  }
+
+  .hero-features,
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  header h1 {
+    font-size: 1.85rem;
+  }
+}
+
+/* Layar Smartphone (maksimal 600px) */
+@media (max-width: 600px) {
+  header {
+    padding: 1.5rem 1rem 2rem;
+  }
+
+  .logo {
+    width: 82px;
+    height: 82px;
+  }
+
+  nav ul {
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.25rem;
+  }
+
+  nav a {
+    padding: 0.45rem 1rem;
+    font-size: 0.92rem;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  header .subtitle {
+    font-size: 0.95rem;
+  }
+
+  main {
+    margin: 1.25rem auto;
+    padding: 0 1rem;
+  }
+
+  section {
+    padding: 1.35rem;
+    margin-bottom: 1.35rem;
+  }
+
+  h2 {
+    font-size: 1.35rem;
+  }
+
+  .hero-features,
+  .menu-grid {
+    grid-template-columns: 1fr;
+    gap: 1.1rem;
+  }
+
+  .menu-card img {
+    height: 200px;
+  }
+
+  .btn {
+    display: block;
+    text-align: center;
+    width: 100%;
+  }
+
+  footer {
+    font-size: 0.88rem;
+    padding: 1.25rem 1rem;
+  }
+}
